@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.VolumeIcon.icns
+
+# Документы
+*.doc
+*.docx
+*.pdf
+*.PDF
+*.ppt
+*.pptx
+*.PPT
+*.PPTX
+*.xls
+*.xlsx
+
+# Временные и бинарные файлы
+*.xmcd
+*.bin
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# .NET / C#
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# IDE
+.idea/
+.vscode/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Переменные окружения
+.env
+.env.*
+!.env.example
+*.local

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Линейное программирование — Математические основы принятия решений</title>
+<link rel="icon" href="../../../../images/logo.svg">
+<link rel="stylesheet" href="../../../../css/style.css"></head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="../../../../index.html"><img src="../../../../images/logo.svg" alt="" width="36" height="36"><span>МОПР</span></a>
+<button id="menu-btn" aria-label="Меню">☰</button><button id="theme-btn" aria-label="Тема">◐</button></div>
+<nav id="nav">
+<ul>
+<li><a href="../../../../index.html">Главная</a></li>
+<li><a href="../../../section1/about_course.html">О дисциплине</a>
+<ul>
+<li><a href="../../../section1/section1_1/general_inf.html">Общая информация</a></li>
+<li><a href="../../../section1/section1_2/goals.html">Цели и задачи дисциплины</a></li>
+<li><a href="../../../section1/section1_3/place_in_edu.html">Место дисциплины в образовательной программе</a></li>
+<li><a href="../../../section1/section1_4/results.html">Результаты обучения</a></li>
+</ul>
+</li>
+<li><a href="../../theoretical_foudations.html">Теоретические основы</a>
+<ul>
+<li><a href="../../section2_1/analyze.html">Анализ и принятие решений</a>
+<ul>
+<li><a href="../../section2_1/section2_1_1/basics.html">Основы анализа и принятия решений</a></li>
+<li><a href="../../section2_1/section2_1_2/sys_analyze.html">Системный анализ и структуризация проблемы</a></li>
+</ul>
+</li>
+<li><a href="../methods_optimization.html">Методы оптимизации</a>
+<ul>
+<li><a href="line_prog.html" class="active">Линейное программирование</a></li>
+<li><a href="../section2_2_2/simplex.html">Симплексный метод</a></li>
+<li><a href="../section2_2_3/transport_and_net_tasks.html">Транспортные и сетевые задачи</a></li>
+<li><a href="../section2_2_4/integer_prog.html">Целочисленное программирование</a></li>
+<li><a href="../section2_2_5/dynamic_prog.html">Нелинейное и динамическое программирование</a></li>
+</ul>
+</li>
+<li><a href="../../section2_3/petris_net.html">Сети Петри</a></li>
+</ul>
+</li>
+<li><a href="../../../section3/edu_materials.html">Учебные материалы</a>
+<ul>
+<li><a href="../../../section3/section3_1/practice_part.html">Практическая часть</a></li>
+<li><a href="../../../section3/section3_2/tools.html">Инструментальные средства</a></li>
+<li><a href="../../../section3/section3_3/preparing_test.html">Подготовка к зачёту</a></li>
+<li><a href="../../../section3/section3_4/literature.html">Литература и дополнительные материалы</a></li>
+</ul>
+</li>
+</ul>
+</header>
+<main>
+<div class="crumbs"><a href="../../../../index.html">Главная</a> › <a href="../../theoretical_foudations.html">Теоретические основы</a> › <a href="../methods_optimization.html">Методы оптимизации</a> › Линейное программирование</div>
+<h1>Линейное программирование</h1>
+<p>Линейное программирование оптимизирует линейную целевую функцию при линейных ограничениях.</p>
+<div class="formula">Z = c₁x₁ + c₂x₂ + … + cₙxₙ → max (min)</div>
+<div class="formula">a₁₁x₁ + … + a₁ₙxₙ ≤ b₁ … , &nbsp; xⱼ ≥ 0</div>
+<h2>Пример: производственный план</h2>
+<div class="tw">
+<table>
+<tr><th>Ресурс</th><th>Изделие A</th><th>Изделие B</th><th>Запас</th></tr>
+<tr><td>Сырьё</td><td>2</td><td>1</td><td>100</td></tr>
+<tr><td>Время</td><td>1</td><td>3</td><td>90</td></tr>
+<tr><td>Прибыль</td><td>30</td><td>20</td><td>—</td></tr>
+</table>
+</div>
+<div class="formula">Z = 30x₁ + 20x₂ → max; &nbsp; 2x₁ + x₂ ≤ 100; &nbsp; x₁ + 3x₂ ≤ 90</div>
+<p>Графически решение находится в вершине многоугольника допустимых решений. Анализ чувствительности показывает, как меняется оптимум при изменении правых частей ограничений и коэффициентов.</p>
+<div class="pn"><a href="../methods_optimization.html">← Методы оптимизации</a><a href="../section2_2_2/simplex.html">Симплексный метод →</a></div>
+</main>
+<footer>РГРТУ им. В.Ф. Уткина · каф. АСУ · Учебная практика, 2026 · Фомин А.С., гр. 535 · Руководитель: Витязева Т.А.</footer>
+<script src="../../../../js/main.js"></script>
+</body>
+</html>
